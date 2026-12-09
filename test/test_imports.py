@@ -9,7 +9,9 @@ def test_all_proto_imports():
         common_enums_pb2,
     )
     from agentic_mesh_protocol.context.v1 import (
+        context_messages_pb2,
         context_service_pb2,
+        context_service_pb2_grpc,
     )
 
     # Cost service imports
@@ -66,6 +68,13 @@ def test_all_proto_imports():
     assert hasattr(common_enums_pb2, "DESCRIPTOR")
     assert hasattr(pagination_pb2, "DESCRIPTOR")
     assert hasattr(context_service_pb2, "DESCRIPTOR")
+    assert hasattr(
+        context_service_pb2_grpc.ContextServiceServicer, "GetConnectionTools"
+    )
+    assert hasattr(
+        context_service_pb2_grpc.ContextServiceServicer, "CallConnectionTool"
+    )
+    assert hasattr(context_messages_pb2, "ConnectionToolCallResult")
     assert hasattr(module_service_pb2, "DESCRIPTOR")
     assert hasattr(registry_service_pb2, "DESCRIPTOR")
     assert hasattr(storage_service_pb2, "DESCRIPTOR")

@@ -334,7 +334,7 @@ Install with: `uv sync` (installs runtime + dev group by default)
 ## Package Metadata
 
 - **Distribution name**: `agentic-mesh-protocol` / **import name**: `agentic_mesh_protocol`
-- **Current version**: 1.3.0.dev0 (tracked in `pyproject.toml` and `.bumpversion.toml`; `gen/agentic_mesh_protocol/__version__.py` is generated from `pyproject.toml`)
+- **Current version**: 1.4.0.dev0 (tracked in `pyproject.toml` and `.bumpversion.toml`; `gen/agentic_mesh_protocol/__version__.py` is generated from `pyproject.toml`)
 - **License**: Proprietary
 - **Python support**: 3.11+ (protovalidate 2 needs 3.11); classifiers advertise 3.11-3.14; the CI matrix tests 3.11-3.13
 - **Build system**: setuptools with modern pyproject.toml (PEP 517/518)
