@@ -8,7 +8,7 @@ resolution-markers = [
 
 [[package]]
 name = "agentic-mesh-protocol"
-version = "1.4.0.dev0"
+version = "1.5.0.dev1"
 source = { editable = "." }
 dependencies = [
     { name = "bump-my-version" },
